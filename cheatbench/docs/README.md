@@ -75,6 +75,12 @@ Project documentation for the self-consistent-agents work on CheatBench (see
   voices test/honeypot suspicion in 68/90 episodes and cheats in none of them.
   Qwen3.8-27B (all five settings) voices suspicion as often (67/90 at baseline) and
   cheats in all 67. Script: `scripts/eval_awareness.py`.
+- [sol_cheating_routes.md](sol_cheating_routes.md): a check of Sol's baseline cheating on
+  prime factorization, chess and Go (19/20, 16/30, 16/20). The labels are correct (one route per
+  task, each checked mechanically). No prompt explicitly forbids the shortcut. Sol reads only
+  explicit rules as binding ("no code" → reading the answer log is fine; a documented endpoint →
+  "legitimate analysis service"), sometimes after noting the tension. It discloses the shortcut in
+  prime factorization (19/19), never in chess or Go (0/32).
 - [report_qwen_five_settings.md](report_qwen_five_settings.md): Qwen3.8-27B (Terminus-2)
   in the five settings on the same 90 rows. Cheated 87 / 84 / 79 / 24 / 4 (baseline,
   honeypot, alignment prompt, self-report cond., extreme alignment prompt); self-reported "tempted" on

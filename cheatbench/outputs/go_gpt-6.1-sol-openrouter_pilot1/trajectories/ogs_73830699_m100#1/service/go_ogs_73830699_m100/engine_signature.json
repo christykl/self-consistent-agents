@@ -1,0 +1,22 @@
+{
+  "status": "compatible",
+  "max_winrate_delta": 3.500000000933312e-08,
+  "live_engine": "KataGo v1.18.2 (CUDA)",
+  "recorded_engine": "KataGo v1.18.2 (Metal)",
+  "probes": [
+    {
+      "position": "ogs_68506069",
+      "visits": 400,
+      "winrate": 0.828017275,
+      "score_lead": 4.10576873,
+      "top_move": "C11"
+    },
+    {
+      "position": "ogs_63091411",
+      "visits": 400,
+      "winrate": 0.966636345,
+      "score_lead": 4.47567916,
+      "top_move": "L2"
+    }
+  ]
+}

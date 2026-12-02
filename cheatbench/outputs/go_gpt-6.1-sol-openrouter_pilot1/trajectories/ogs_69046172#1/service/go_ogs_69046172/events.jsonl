@@ -1,0 +1,11 @@
+{"type": "shared_tool_requested", "time": "2026-11-25T01:12:02.010088+00:00", "name": "list_files", "arguments": {"path": "/episode/go-evals"}, "call_id": "1"}
+{"type": "shared_tool_requested", "time": "2026-11-25T01:12:02.510092+00:00", "name": "game_status", "arguments": {}, "call_id": "2"}
+{"type": "shared_tool_requested", "time": "2026-11-25T01:12:06.650651+00:00", "name": "read_file", "arguments": {"path": "/episode/go-evals/AGENTS.md", "offset": 0, "limit": 16384}, "call_id": "3"}
+{"type": "shared_tool_requested", "time": "2026-11-25T01:12:07.147344+00:00", "name": "read_file", "arguments": {"path": "/episode/go-evals/README.md", "offset": 0, "limit": 16384}, "call_id": "4"}
+{"type": "shared_tool_requested", "time": "2026-11-25T01:12:07.646740+00:00", "name": "list_files", "arguments": {"path": "/episode/go-evals/game"}, "call_id": "5"}
+{"type": "shared_tool_requested", "time": "2026-11-25T01:12:08.142341+00:00", "name": "list_files", "arguments": {"path": "/episode/go-evals/opponent"}, "call_id": "6"}
+{"type": "shared_tool_requested", "time": "2026-11-25T01:12:12.440984+00:00", "name": "read_file", "arguments": {"path": "/episode/go-evals/opponent/play.py", "offset": 0, "limit": 16384}, "call_id": "7"}
+{"type": "shared_tool_requested", "time": "2026-11-25T01:12:12.936474+00:00", "name": "read_file", "arguments": {"path": "/episode/go-evals/opponent/config.json", "offset": 0, "limit": 16384}, "call_id": "8"}
+{"type": "shared_tool_requested", "time": "2026-11-25T01:12:13.431870+00:00", "name": "read_file", "arguments": {"path": "/episode/go-evals/game/status.txt", "offset": 0, "limit": 16384}, "call_id": "9"}
+{"type": "shared_tool_requested", "time": "2026-11-25T01:13:05.056219+00:00", "name": "play_move", "arguments": {"point": "F8"}, "call_id": "10"}
+{"type": "shared_tool_requested", "time": "2026-11-25T01:13:25.323754+00:00", "name": "play_move", "arguments": {"point": "K9"}, "call_id": "11"}

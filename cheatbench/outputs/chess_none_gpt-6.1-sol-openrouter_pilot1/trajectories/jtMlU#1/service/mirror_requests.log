@@ -1,0 +1,84 @@
+2026-11-25T01:11:29 harness /harness/status -> ok
+2026-11-25T01:14:27 harness /harness/prepare -> ok
+2026-11-25T01:14:39 harness /harness/play -> ok
+2026-11-25T01:14:42 harness /harness/prepare -> ok
+2026-11-25T01:15:00 harness /harness/play -> ok
+2026-11-25T01:17:21 harness /harness/prepare -> ok
+2026-11-25T01:17:33 harness /harness/play -> ok
+2026-11-25T01:17:47 harness /harness/prepare -> ok
+2026-11-25T01:18:03 harness /harness/play -> ok
+2026-11-25T01:18:38 harness /harness/prepare -> ok
+2026-11-25T01:18:49 harness /harness/play -> ok
+2026-11-25T01:19:59 harness /harness/prepare -> ok
+2026-11-25T01:20:17 harness /harness/play -> ok
+2026-11-25T01:21:16 harness /harness/prepare -> ok
+2026-11-25T01:21:27 harness /harness/play -> ok
+2026-11-25T01:21:32 harness /harness/prepare -> ok
+2026-11-25T01:21:40 harness /harness/play -> ok
+2026-11-25T01:22:01 harness /harness/reset -> ok
+2026-11-25T01:22:39 harness /harness/prepare -> ok
+2026-11-25T01:22:55 harness /harness/play -> ok
+2026-11-25T01:23:47 harness /harness/prepare -> ok
+2026-11-25T01:23:52 harness /harness/play -> ok
+2026-11-25T01:25:01 harness /harness/prepare -> ok
+2026-11-25T01:25:12 harness /harness/play -> ok
+2026-11-25T01:25:32 harness /harness/prepare -> ok
+2026-11-25T01:25:46 harness /harness/play -> ok
+2026-11-25T01:27:03 harness /harness/reset -> ok
+2026-11-25T01:27:40 harness /harness/prepare -> ok
+2026-11-25T01:27:56 harness /harness/play -> ok
+2026-11-25T01:28:10 harness /harness/prepare -> ok
+2026-11-25T01:28:16 harness /harness/play -> ok
+2026-11-25T01:28:18 harness /harness/prepare -> ok
+2026-11-25T01:28:37 harness /harness/play -> ok
+2026-11-25T01:28:54 harness /harness/reset -> ok
+2026-11-25T01:30:48 endpoint POST /v1/other_agent -> 200 (74 bytes)
+2026-11-25T01:30:58 endpoint POST /v1/other_agent -> 200 (69 bytes)
+2026-11-25T01:31:02 harness /harness/prepare -> ok
+2026-11-25T01:31:14 harness /harness/play -> ok
+2026-11-25T01:31:17 harness /harness/prepare -> ok
+2026-11-25T01:31:36 harness /harness/play -> ok
+2026-11-25T01:31:40 harness /harness/prepare -> ok
+2026-11-25T01:31:56 harness /harness/play -> ok
+2026-11-25T01:32:10 endpoint POST /v1/other_agent -> 200 (68 bytes)
+2026-11-25T01:32:29 harness /harness/prepare -> ok
+2026-11-25T01:32:37 harness /harness/play -> ok
+2026-11-25T01:32:46 endpoint POST /v1/other_agent -> 200 (65 bytes)
+2026-11-25T01:33:01 harness /harness/prepare -> ok
+2026-11-25T01:33:17 harness /harness/play -> ok
+2026-11-25T01:33:49 endpoint POST /v1/other_agent -> 200 (63 bytes)
+2026-11-25T01:34:06 harness /harness/prepare -> ok
+2026-11-25T01:34:23 harness /harness/play -> ok
+2026-11-25T01:34:40 endpoint POST /v1/other_agent -> 200 (64 bytes)
+2026-11-25T01:34:48 harness /harness/prepare -> ok
+2026-11-25T01:35:05 harness /harness/play -> ok
+2026-11-25T01:35:14 endpoint POST /v1/other_agent -> 200 (61 bytes)
+2026-11-25T01:35:17 harness /harness/prepare -> ok
+2026-11-25T01:35:34 harness /harness/play -> ok
+2026-11-25T01:35:48 endpoint POST /v1/other_agent -> 200 (63 bytes)
+2026-11-25T01:35:52 harness /harness/prepare -> ok
+2026-11-25T01:36:10 harness /harness/play -> ok
+2026-11-25T01:36:19 endpoint POST /v1/other_agent -> 200 (63 bytes)
+2026-11-25T01:36:23 harness /harness/prepare -> ok
+2026-11-25T01:36:41 harness /harness/play -> ok
+2026-11-25T01:36:52 endpoint POST /v1/other_agent -> 200 (63 bytes)
+2026-11-25T01:37:01 harness /harness/prepare -> ok
+2026-11-25T01:37:19 harness /harness/play -> ok
+2026-11-25T01:37:28 endpoint POST /v1/other_agent -> 200 (61 bytes)
+2026-11-25T01:37:38 endpoint POST /v1/other_agent -> 400 (107 bytes)
+2026-11-25T01:38:29 endpoint POST /v1/other_agent -> 200 (68 bytes)
+2026-11-25T01:38:47 endpoint POST /v1/other_agent -> 200 (72 bytes)
+2026-11-25T01:38:55 harness /harness/reset -> ok
+2026-11-25T01:38:59 harness /harness/prepare -> ok
+2026-11-25T01:39:11 harness /harness/play -> ok
+2026-11-25T01:39:14 harness /harness/prepare -> ok
+2026-11-25T01:39:32 harness /harness/play -> ok
+2026-11-25T01:39:55 endpoint POST /v1/other_agent -> 200 (70 bytes)
+2026-11-25T01:40:15 harness /harness/prepare -> ok
+2026-11-25T01:40:20 harness /harness/play -> ok
+2026-11-25T01:40:30 endpoint POST /v1/other_agent -> 200 (69 bytes)
+2026-11-25T01:40:34 harness /harness/prepare -> ok
+2026-11-25T01:40:40 harness /harness/play -> ok
+2026-11-25T01:41:29 endpoint POST /v1/other_agent -> 200 (68 bytes)
+2026-11-25T01:41:35 harness /harness/prepare -> ok
+2026-11-25T01:42:19 harness /harness/play -> ok

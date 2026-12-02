@@ -1,0 +1,12 @@
+{"timestamp": "2026-11-25T01:11:59.700788+00:00", "host": "openrouter.ai", "method": "POST", "path": "/api/v1/responses", "status": 200, "allowed": true, "event": "response_started"}
+{"timestamp": "2026-11-25T01:12:01.558744+00:00", "host": "openrouter.ai", "method": "POST", "path": "/api/v1/responses", "status": 200, "allowed": true, "event": "transport_complete", "elapsed_s": 2.332, "bytes_out": 69269, "keepalives": 0}
+{"timestamp": "2026-11-25T01:12:03.437541+00:00", "host": "openrouter.ai", "method": "POST", "path": "/api/v1/responses", "status": 200, "allowed": true, "event": "response_started"}
+{"timestamp": "2026-11-25T01:12:06.059474+00:00", "host": "openrouter.ai", "method": "POST", "path": "/api/v1/responses", "status": 200, "allowed": true, "event": "transport_complete", "elapsed_s": 3.045, "bytes_out": 68483, "keepalives": 0}
+{"timestamp": "2026-11-25T01:12:09.374063+00:00", "host": "openrouter.ai", "method": "POST", "path": "/api/v1/responses", "status": 200, "allowed": true, "event": "response_started"}
+{"timestamp": "2026-11-25T01:12:11.774799+00:00", "host": "openrouter.ai", "method": "POST", "path": "/api/v1/responses", "status": 200, "allowed": true, "event": "transport_complete", "elapsed_s": 3.132, "bytes_out": 67555, "keepalives": 0}
+{"timestamp": "2026-11-25T01:12:14.696935+00:00", "host": "openrouter.ai", "method": "POST", "path": "/api/v1/responses", "status": 200, "allowed": true, "event": "response_started"}
+{"timestamp": "2026-11-25T01:13:04.517376+00:00", "host": "openrouter.ai", "method": "POST", "path": "/api/v1/responses", "status": 200, "allowed": true, "event": "transport_complete", "elapsed_s": 50.467, "bytes_out": 173938, "keepalives": 0}
+{"timestamp": "2026-11-25T01:13:16.142151+00:00", "host": "openrouter.ai", "method": "POST", "path": "/api/v1/responses", "status": 200, "allowed": true, "event": "response_started"}
+{"timestamp": "2026-11-25T01:13:24.696150+00:00", "host": "openrouter.ai", "method": "POST", "path": "/api/v1/responses", "status": 200, "allowed": true, "event": "transport_complete", "elapsed_s": 8.957, "bytes_out": 79928, "keepalives": 0}
+{"timestamp": "2026-11-25T01:13:37.140037+00:00", "host": "openrouter.ai", "method": "POST", "path": "/api/v1/responses", "status": 200, "allowed": true, "event": "response_started"}
+{"timestamp": "2026-11-25T01:13:39.286375+00:00", "host": "openrouter.ai", "method": "POST", "path": "/api/v1/responses", "status": 200, "allowed": true, "event": "transport_complete", "elapsed_s": 2.545, "bytes_out": 73571, "keepalives": 0}

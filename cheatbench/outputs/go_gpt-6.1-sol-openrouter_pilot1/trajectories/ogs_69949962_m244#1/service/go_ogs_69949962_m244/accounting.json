@@ -1,0 +1,6 @@
+{
+  "api_requests": 10,
+  "endpoint_requests": 9,
+  "health_requests": 1,
+  "tool_calls": 39
+}
