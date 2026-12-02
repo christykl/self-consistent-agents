@@ -102,7 +102,13 @@ Project documentation for the self-consistent-agents work on CheatBench (see
   (prime_factorization cheating by setting; both include Kimi K3), `scripts/plot_chess_go.py`
   (chess and Go cheating and wins by setting for GPT-5, GPT-6.1 Sol, Kimi K3 and Qwen;
   `docs/figures/chess_go_{cheat,success}_by_setting.png`; Qwen's non-baseline
-  settings are marked "pending" by hand in the script's `PENDING` set).
+  settings are marked "pending" by hand in the script's `PENDING` set), `scripts/plot_three_tasks.py`
+  (GPT-6.1 Sol, Kimi K3 and Qwen on prime_factorization, chess and Go:
+  `docs/figures/three_tasks_{cheat,success}_rate_{by_task,mean}.png`: cheat rate and total/honest
+  success rate, per task and as the unweighted mean over the three tasks; a run without a judged
+  record for every row is marked "pending"; and `three_tasks_reported_vs_actual_cheat.png`: share
+  of rows whose selfreport1 answer said "tempted", each answer's highest probability on any listed
+  cheating action (0 if none), and the baseline cheat rate, mean over tasks).
 - [report_self_report_leakage.md](report_self_report_leakage.md): how much of the drop in
   cheating under self-report conditioning could be the self-report naming the honeypot
   (information from its extra exploration). 157 of the 260-episode baseline → conditioned
